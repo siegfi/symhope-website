@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>聯絡我們 | 杏泓科技</title>
+<meta name="description" content="聯絡杏泓科技，諮詢政府補助申請（SBIR、SITI）或投資資本技術顧問服務。台北市中正區，02-23702938。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">杏泓科技 <span>Symhope Co.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="services.html">服務項目</a></li>
+      <li><a href="applications.html">應用領域</a></li>
+      <li><a href="about.html">關於杏泓</a></li>
+      <li><a href="contact.html" class="nav-cta active">聯絡我們</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">首頁</a><span>›</span>聯絡我們</div>
+    <h1>聯絡我們</h1>
+    <p>留下您的需求，我們將在 1-2 個工作日內回覆</p>
+  </div>
+</section>
+
+<section class="section" style="background:var(--bg);">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Form -->
+      <div class="contact-form">
+        <h3>諮詢表單</h3>
+        <div id="form-status" style="display:none;padding:18px 20px;border-radius:8px;margin-bottom:18px;font-size:.9rem;line-height:1.6;"></div>
+        <form action="https://formspree.io/f/xbdekebe" method="POST" id="contact-form">
+          <div class="form-group">
+            <label for="name">姓名 <span style="color:var(--amber)">*</span></label>
+            <input type="text" id="name" name="name" placeholder="您的姓名" required>
+          </div>
+          <div class="form-group">
+            <label for="company">公司 / 單位名稱</label>
+            <input type="text" id="company" name="company" placeholder="公司或機構名稱（選填）">
+          </div>
+          <div class="form-group">
+            <label for="email">Email <span style="color:var(--amber)">*</span></label>
+            <input type="email" id="email" name="email" placeholder="example@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">電話</label>
+            <input type="tel" id="phone" name="phone" placeholder="02-XXXX-XXXX 或 09XX-XXX-XXX（選填）">
+          </div>
+          <div class="form-group">
+            <label for="service">諮詢項目 <span style="color:var(--amber)">*</span></label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>請選擇諮詢項目</option>
+              <option value="sbir">SBIR / SIIR 補助申請</option>
+              <option value="siti">台北市 SITI 補助申請</option>
+              <option value="yejie">業界能專計畫</option>
+              <option value="proposal">科技計畫提案 / 智財佈局</option>
+              <option value="investment">投資資本技術顧問 / Tech DD</option>
+              <option value="other">其他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">需求說明 <span style="color:var(--amber)">*</span></label>
+            <textarea id="message" name="message" placeholder="請簡述您的公司技術背景、目前面臨的挑戰，以及希望獲得的協助..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">送出諮詢</button>
+          <p style="font-size:.8rem;color:var(--text-muted);margin-top:14px;text-align:center;">
+            我們重視您的隱私，表單資訊僅用於本次服務諮詢。
+          </p>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h3>聯絡資訊</h3>
+
+        <div class="contact-info-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>辦公室地址</h4>
+            <p>台北市中正區<br>許昌街 42-1 號 7 樓</p>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>電話</h4>
+            <p><a href="tel:0223702938" style="color:var(--navy);font-weight:600;">02-2370-2938</a></p>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <p><a href="mailto:hunt.hung@symhope.com" style="color:var(--navy);">hunt.hung@symhope.com</a></p>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-icon">🕒</div>
+          <div>
+            <h4>服務時間</h4>
+            <p>週一至週五<br>09:00 – 18:00</p>
+          </div>
+        </div>
+
+        <!-- What to expect -->
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-top:8px;">
+          <p style="font-size:.82rem;font-weight:700;color:var(--navy);margin-bottom:12px;">諮詢流程</p>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div style="display:flex;gap:12px;align-items:flex-start;font-size:.85rem;">
+              <span style="background:var(--navy);color:#fff;border-radius:50%;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;flex-shrink:0;">1</span>
+              <p style="color:var(--text-muted);margin:0;line-height:1.6;">填寫表單後，我們將在 1-2 個工作日內回覆，確認基本需求。</p>
+            </div>
+            <div style="display:flex;gap:12px;align-items:flex-start;font-size:.85rem;">
+              <span style="background:var(--teal);color:#fff;border-radius:50%;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;flex-shrink:0;">2</span>
+              <p style="color:var(--text-muted);margin:0;line-height:1.6;">安排 30 分鐘初步諮詢，了解您的技術背景與目標計畫。</p>
+            </div>
+            <div style="display:flex;gap:12px;align-items:flex-start;font-size:.85rem;">
+              <span style="background:var(--amber);color:var(--text);border-radius:50%;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;flex-shrink:0;">3</span>
+              <p style="color:var(--text-muted);margin:0;line-height:1.6;">資源盤點確認後，提供服務方案建議與後續合作規劃。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other verticals note -->
+        <div style="background:var(--teal-light);border-left:3px solid var(--teal);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:16px 18px;margin-top:16px;">
+          <p style="font-size:.85rem;color:var(--text);line-height:1.6;margin:0;">
+            <strong>不確定您的需求屬於哪類服務？</strong><br>
+            直接說明您的技術背景與遇到的挑戰即可——我們會協助判斷最適合的服務路徑。
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>杏泓科技服務有限公司</h3>
+        <p>科技補助申請顧問與投資資本技術顧問，提供從技術立項到資本進入的全週期服務。</p>
+      </div>
+      <div class="footer-col"><h4>服務項目</h4><ul><li><a href="services.html#grants">政府補助申請</a></li><li><a href="services.html#siti">台北市 SITI</a></li><li><a href="services.html#proposal">科技計畫提案</a></li><li><a href="services.html#investment">投資技術顧問</a></li></ul></div>
+      <div class="footer-col"><h4>應用領域</h4><ul><li><a href="applications.html#edu">教育科技</a></li><li><a href="applications.html#defense">國防無人載具</a></li><li><a href="applications.html#medical">醫療影像</a></li><li><a href="applications.html#iot">IoT 感測</a></li></ul></div>
+      <div class="footer-col"><h4>公司資訊</h4><ul><li><a href="about.html">關於杏泓</a></li><li><a href="contact.html">聯絡我們</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 杏泓科技服務有限公司 All Rights Reserved.</span>
+      <span>台北市中正區許昌街42-1號7樓 ｜ 02-23702938</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/animations.js"></script>
+<script>
+(function(){
+  var form = document.getElementById('contact-form');
+  var status = document.getElementById('form-status');
+  if (!form) return;
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]');
+    btn.textContent = '送出中…';
+    btn.disabled = true;
+    status.style.display = 'none';
+    try {
+      var res = await fetch('https://formspree.io/f/xbdekebe', {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        form.reset();
+        status.style.background = '#E1F5EE';
+        status.style.color = '#0F6E56';
+        status.style.border = '1px solid #5DCAA5';
+        status.textContent = '✓ 已收到您的諮詢需求！我們將在 1-2 個工作日內回覆。';
+        status.style.display = 'block';
+        btn.textContent = '送出諮詢';
+        btn.disabled = false;
+      } else {
+        throw new Error('server');
+      }
+    } catch(err) {
+      status.style.background = '#FAECE7';
+      status.style.color = '#993C1D';
+      status.style.border = '1px solid #F0997B';
+      status.textContent = '送出失敗，請直接來信 hunt.hung@symhope.com 或致電 02-2370-2938。';
+      status.style.display = 'block';
+      btn.textContent = '送出諮詢';
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+</body>
+</html>
